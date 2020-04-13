@@ -1,8 +1,8 @@
 * [Home](Home)
 * Features
-  * [Consulta de ocorrências](Consulta)
+  * [Consultas restritas](Consulta)
+  * [Consultas abertas](Estudos)
   * [Denúncia de ocorrências](Denunciar)
-  * [Estudos de ocorrências](Estudos)
 * [Endpoints](Endpoints)
 * API
   * [Basic Error Controller](BasicErrorControllerApi)
