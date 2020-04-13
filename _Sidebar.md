@@ -1,11 +1,11 @@
 * [Home](Home.md)
 * [Endpoints](Endpoints.md)
 * API
-  * [BasicErrorController](BasicErrorControllerApi.md)
-  * [OperationHandler](OperationHandlerApi.md)
-  * [WebMVCLinksHandler](WebMvcLinksHandlerApi.md)
+  * [Basic Error Controller](BasicErrorControllerApi.md)
+  * [Operation Handler](OperationHandlerApi.md)
+  * [Web MVC Links Handler](WebMvcLinksHandlerApi.md)
 * Models
   * [Link](Link.md)
-  * [MapstringLink](MapstringLink.md)
-  * [ModelAndView](ModelAndView.md)
+  * [Mapstring Link](MapstringLink.md)
+  * [Model And View](ModelAndView.md)
   * [View](View.md)
