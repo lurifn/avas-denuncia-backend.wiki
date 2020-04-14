@@ -1,7 +1,7 @@
 * [Home](Home)
 * Features
-  * [Consultas restritas](Consulta)
   * [Consultas abertas](Estudos)
+  * [Consultas restritas](Consulta)
   * [Denúncia de ocorrências](Denunciar)
 * [Endpoints](Endpoints)
 * API
